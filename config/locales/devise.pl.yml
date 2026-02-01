@@ -1,0 +1,53 @@
+pl:
+  devise:
+    confirmations:
+      confirmed: "Twój adres email został potwierdzony."
+      send_instructions: "Otrzymasz email z instrukcją potwierdzenia adresu."
+      send_paranoid_instructions: "Jeśli Twój email istnieje w bazie, otrzymasz instrukcję potwierdzenia."
+    failure:
+      already_authenticated: "Jesteś już zalogowany."
+      inactive: "Twoje konto nie zostało jeszcze aktywowane."
+      invalid: "Nieprawidłowy email lub hasło."
+      locked: "Twoje konto zostało zablokowane."
+      last_attempt: "Masz jeszcze jedną próbę zanim konto zostanie zablokowane."
+      not_found_in_database: "Nieprawidłowy email lub hasło."
+      timeout: "Sesja wygasła. Zaloguj się ponownie."
+      unauthenticated: "Musisz się zalogować."
+      unconfirmed: "Musisz potwierdzić swój adres email."
+    passwords:
+      no_token: "Nie możesz wejść na tę stronę bez linku z emaila."
+      send_instructions: "Otrzymasz email z instrukcją resetowania hasła."
+      send_paranoid_instructions: "Jeśli Twój email istnieje w bazie, otrzymasz link do resetowania hasła."
+      updated: "Hasło zostało zmienione. Jesteś zalogowany."
+      updated_not_active: "Hasło zostało zmienione."
+    registrations:
+      destroyed: "Konto zostało usunięte."
+      signed_up: "Rejestracja udana!"
+      update_needs_confirmation: "Konto zaktualizowane, ale musisz potwierdzić nowy email."
+      updated: "Konto zostało zaktualizowane."
+    sessions:
+      signed_in: "Zalogowano pomyślnie."
+      signed_out: "Wylogowano pomyślnie."
+      already_signed_out: "Wylogowano pomyślnie."
+  errors:
+    messages:
+      already_confirmed: "został już potwierdzony"
+      expired: "wygasł, poproś o nowy"
+      not_found: "nie znaleziono"
+      not_saved:
+        one: "1 błąd uniemożliwił zapisanie:"
+        other: "%{count} błędy uniemożliwiły zapisanie:"
+  activerecord:
+    errors:
+      models:
+        user:
+          attributes:
+            email:
+              blank: "nie może być pusty"
+              taken: "jest już zajęty"
+              invalid: "jest nieprawidłowy"
+            password:
+              blank: "nie może być puste"
+              too_short: "jest za krótkie (minimum %{count} znaków)"
+            password_confirmation:
+              confirmation: "nie zgadza się z hasłem"

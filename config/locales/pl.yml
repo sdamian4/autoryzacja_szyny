@@ -1,0 +1,13 @@
+pl:
+  activerecord:
+    attributes:
+      user:
+        email: "Email"
+        password: "Hasło"
+        password_confirmation: "Powtórz hasło"
+  errors:
+    messages:
+      blank: "nie może być puste"
+      not_saved:
+        one: "1 błąd uniemożliwił zapisanie:"
+        other: "%{count} błędy uniemożliwiły zapisanie:"

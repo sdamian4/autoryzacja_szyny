@@ -1,0 +1,20 @@
+<div class="container mt-5">
+    <div class="card p-4 mx-auto" style="max-width: 400px;">
+        <h2 class="text-center mb-4">Przypomnij hasło</h2>
+
+        <%= form_for(resource, as: resource_name, url: password_path(resource_name), html: { method: :post }) do |f| %>
+        <%= render "devise/shared/error_messages", resource: resource %>
+
+        <div class="mb-3">
+            <%= f.label :email, "Adres email", class: "form-label" %>
+            <%= f.email_field :email, class: "form-control", autofocus: true, autocomplete: "email" %>
+        </div>
+
+        <%= f.submit "Wyślij link do resetu", class: "btn btn-elegant w-100" %>
+        <% end %>
+
+        <div class="text-center mt-3">
+            <%= link_to "Wróć do logowania", new_session_path(resource_name), style: "color: #7c8a94;" %>
+        </div>
+    </div>
+</div>
